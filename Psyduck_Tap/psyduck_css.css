@@ -1,0 +1,47 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #fffbe6;
+  margin: 0;
+  padding: 20px;
+}
+
+#psyduck {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#psyduck:active {
+  transform: scale(0.95);
+}
+
+#score {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+#stress-bar {
+  width: 80%;
+  height: 20px;
+  background-color: #ddd;
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#stress-fill {
+  width: 0%;
+  height: 100%;
+  background-color: red;
+  transition: width 0.2s;
+}
+
+#game-over {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
